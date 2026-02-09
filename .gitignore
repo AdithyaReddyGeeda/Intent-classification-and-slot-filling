@@ -1,1 +1,22 @@
 .venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Model dirs (large; add models locally or via Hugging Face Hub for deployment)
+slot_filling_model/
+xlm-roberta-intent-classifier-final/
+results_intent_classification/
+slot_filling_model_crf/
+
+# Datasets and caches
+data/
+splits/
+ner_dataset_plain/
+tokenized_dataset/
+tokenized_ner_dataset/
+train/
+validation/
+test/
+*.arrow
