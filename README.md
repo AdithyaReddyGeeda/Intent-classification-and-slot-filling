@@ -61,6 +61,3 @@ Streamlit app for **intent classification** and **slot filling** across 51 langu
 - Python 3.8+
 - PyTorch, Transformers, Streamlit (see `requirements.txt`)
 
-## Disclaimer
-
-For educational and course-project use only.
